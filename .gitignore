@@ -1,0 +1,14 @@
+# Build directory
+build/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# macOS
+.DS_Store
+
+# Compiled files
+*.o
+*.out
